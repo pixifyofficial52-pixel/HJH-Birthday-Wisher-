@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07040f" />
+  <title>Happy Birthday Fazila</title>
+  <meta name="description" content="A special birthday surprise for Ayesha" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307040f'/%3E%3Cpath d='M32 50C14 36 12 24 20 18c6-4 11-1 12 4 1-5 6-8 12-4 8 6 6 18-12 32z' fill='%23f5c26b'/%3E%3C/svg%3E" />
+
+  <!-- Fonts: Boldonse (titles) + Fredoka (all other text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Tailwind CSS (CDN, no build step) -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Boldonse', 'Fredoka', 'sans-serif'],
+            body: ['Fredoka', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            ink: '#07040f',
+            gold: { 300: '#ffe3a8', 400: '#f8d68e', 500: '#f5c26b', 600: '#d9a441' },
+            rosy: { 300: '#ffb3cc', 400: '#ff8fb3', 500: '#ff5c93', 600: '#e23c78' }
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- shows a readable message instead of a silent black screen if something fails to load -->
+  <script>
+    (function () {
+      var shown = false;
+      function show(msg) {
+        if (shown || !document.body) return;
+        shown = true;
+        var d = document.createElement('div');
+        d.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#3a0b1c;color:#fff;font:12px/1.5 monospace;padding:10px 12px;white-space:pre-wrap;word-break:break-word';
+        d.textContent = 'Something failed to load:\n' + msg + '\n(Check that ALL files, incl. config.js, are uploaded in the root folder.)';
+        document.body.appendChild(d);
+      }
+      window.addEventListener('error', function (e) {
+        var t = e.target;
+        if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { show('Could not load ' + (t.src || t.href)); return; }
+        if (e.message) show(e.message + ' (' + String(e.filename || '').split('/').pop() + ':' + e.lineno + ')');
+      }, true);
+    })();
+  </script>
+</head>
+<body class="bg-ink text-white font-body antialiased">
+  <div id="root"></div>
+  <noscript>Please enable JavaScript to see your birthday surprise.</noscript>
+
+  <!-- React + htm (CDN, no build step) -->
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+
+  <!-- Three.js (3D) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+
+  <script src="config.js"></script>
+  <script src="sound.js"></script>
+  <script src="fx.js"></script>
+  <script src="scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
