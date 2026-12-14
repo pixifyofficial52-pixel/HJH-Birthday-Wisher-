@@ -16,7 +16,7 @@ window.CONFIG = {
 
   /* ---------------- SETTINGS ---------------- */
   settings: {
-    password: '0725',                            // Memories se pehle wala 4-digit password
+    password: '8085',                            // Memories se pehle wala 4-digit password
     musicFile: 'song.mp3',                       // background music (root folder mein)
     musicVolume: 0.6,                            // 0 se 1 tak
     photoMax: 12,                                // media/1.png … media/12.png tak dhoondta hai
@@ -57,7 +57,7 @@ window.CONFIG = {
 
     /* 2. Happy Birthday screen */
     hero: {
-      eyebrow: '01 December',
+      eyebrow: '08 December',
       title1: 'Happy Birthday',
       title2: 'Fazila',
       button: 'Start Birthday Wishes'
